@@ -2,7 +2,7 @@
 
 Intelligent waste classification application using Transfer Learning and computer vision.
 
-**v2.0 - Enhanced Multi-Class Classification** ✨  
+**v2.0 - Enhanced Multi-Class Classification**  
 *An improved version of the previous binary classifier - now supporting 4 waste categories instead of 2*
 
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
